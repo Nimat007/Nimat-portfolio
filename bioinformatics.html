@@ -1,2 +1,332 @@
+
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta http-equiv="refresh" content="0; url=research.html#thesis"><link rel="canonical" href="research.html#thesis"></head><body><p>This page has moved to <a href="research.html#thesis">research.html#thesis</a>.</p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0e10">
+<meta name="description" content="Kazi Nimat Hasan's biomedical research portfolio featuring bulk and single-cell RNA-seq analysis, measles virus host-response research, and computational biology.">
+<title>Bioinformatics Projects | Kazi Nimat Hasan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<style>
+/* Research figures: responsive, consistent with the existing dark theme */
+.research-figure {
+  margin: 1.25rem 0 1.5rem;
+  padding: 0;
+}
+.research-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 680px;
+  object-fit: contain;
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 12px;
+  background: rgba(255,255,255,.025);
+}
+.research-figure figcaption {
+  margin-top: .65rem;
+  color: var(--muted, #a4aeb5);
+  font-size: .82rem;
+  line-height: 1.65;
+}
+.thesis-thumbnail {
+  overflow: hidden;
+  min-width: 0;
+}
+.thesis-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+@media (max-width: 700px) {
+  .research-figure img {
+    max-height: none;
+  }
+  .thesis-thumbnail img {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1 / 1;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+
+<div class="site-shell">
+
+<aside class="profile-card">
+  <div class="portrait-wrap">
+    <img class="portrait" src="assets/profile.jpg" alt="Kazi Nimat Hasan">
+    <span class="availability"><i></i> Seeking PhD · Fall 2027</span>
+  </div>
+
+  <div class="profile-intro">
+    <h1>Kazi Nimat Hasan</h1>
+    <p class="profile-subtitle">Biomedical Engineering · KUET, Bangladesh</p>
+  </div>
+
+  <div class="side-divider"></div>
+
+  <div class="profile-details">
+    <div class="detail-row">
+      <span class="detail-icon">⌖</span>
+      <div><small>BASED IN</small><p>Dhaka, Bangladesh</p></div>
+    </div>
+    <div class="detail-row">
+      <span class="detail-icon">✉</span>
+      <div><small>EMAIL</small><a href="mailto:kazinimat3@gmail.com">kazinimat3@gmail.com</a></div>
+    </div>
+    <div class="detail-row">
+      <span class="detail-icon">◎</span>
+      <div><small>RESEARCH FOCUS</small><p>Bioinformatics &amp; biomedical AI</p></div>
+    </div>
+  </div>
+
+  <a class="cv-button" href="documents/academic/Nimat_Hasan_CV.pdf" target="_blank" rel="noreferrer">Download CV <span>↓</span></a>
+  
+
+  <div class="social-links">
+    <a href="https://www.linkedin.com/in/kazi-nimat-hasan-427852341/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+    <a href="https://github.com/Nimat007" target="_blank" rel="noreferrer" aria-label="GitHub">⌘</a>
+    <a href="mailto:kazinimat3@gmail.com" aria-label="Email">✉</a>
+  </div>
+
+  <p class="sidebar-note">Applying for PhD programs, Fall 2027</p>
+</aside>
+
+<main class="main-content">
+
+<header class="topbar">
+  <nav class="nav-links" aria-label="Main navigation">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="resume.html">Resume</a>
+    <a class="nav-link" href="publications.html">Publications</a>
+    <a class="nav-link active" href="projects.html">Projects</a>
+    <a class="nav-link" href="eca.html">ECA</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+  </nav>
+  <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle light and dark theme">☼</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="eyebrow">UNDERGRADUATE THESIS · COMPUTATIONAL BIOLOGY · GRADE A+</p>
+  <h2>Measles host response across <em>bulk and single-cell RNA-seq</em></h2>
+  <p class="hero-copy">
+    The 2026 measles outbreak in Bangladesh made me ask what the host response
+    to measles looks like after infection. I built a reproducible R pipeline that
+    combines a bulk RNA-seq time course with single-cell data from infected human
+    airway epithelium. The most useful result turned out to be an audit of the
+    study design: it showed which comparisons the public data can support, and
+    which they cannot.
+  </p>
+  <div class="hero-actions">
+    <a class="button-primary" href="https://github.com/Nimat007/measles-transcriptomic-analysis" target="_blank" rel="noreferrer">GitHub repository ↗</a>
+    <a class="button-secondary" href="mailto:kazinimat3@gmail.com?subject=Thesis%20materials">Request thesis materials</a>
+  </div>
+</section>
+
+<!-- THESIS OVERVIEW -->
+<section class="content-section" id="measles">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">THESIS OVERVIEW</p>
+      <h2>Research <em>pipeline</em></h2>
+    </div>
+  </div>
+
+  <div class="research-card thesis-intro">
+    <div class="research-visual thesis-thumbnail">
+      <img src="assets/research/umap-lineages.png" alt="UMAP of measles-infected airway epithelial cells coloured by lineage" loading="lazy">
+    </div>
+    <div>
+      <h3>Integrated Transcriptomic Analysis for Host-Directed Target Discovery in Measles Virus Infection</h3>
+      <p><strong>Individual thesis.</strong> Supervisor: Jeba Fairooz Rahman, Assistant Professor, Department of Biomedical Engineering, KUET. Aug 2025 &ndash; Jul 2026.</p>
+      <p><strong>Question:</strong> Which host responses to measles hold up across a bulk time course and single-cell data, and does the public data support that inference?</p>
+      <p class="small-note">Figure: broad epithelial lineages on an unintegrated UMAP (28,144 cells); cells without a confident call are labelled Unresolved.</p>
+      <p><strong>Data:</strong> GSE229685 (bulk RNA-seq, 4 donors &times; 6 timepoints) and GSE168775 (single-cell RNA-seq, 8 libraries, 28,144 cells after QC).</p>
+      <p><strong>Tools:</strong> R, DESeq2, Seurat, scDblFinder, Harmony, RPCA, LISI. A 14-stage, configuration-driven pipeline that logs parameters and the software environment on every run.</p>
+    </div>
+  </div>
+
+  <div class="thesis-steps">
+
+    <details class="thesis-step" open>
+      <summary>
+        <span class="step-num">01</span>
+        <span><b>Motivation</b><small>Why measles, and why the host response</small></span>
+      </summary>
+      <div class="step-content">
+        <figure class="research-figure">
+          <img src="assets/01_measles_outbreak.png" alt="Illustration and reported-case chart concerning measles in Bangladesh" loading="lazy">
+          <figcaption>Public-health context for the project: the 2026 measles outbreak in Bangladesh.</figcaption>
+        </figure>
+        <p>
+          Vaccination prevents measles, but it does not explain what happens in
+          the airway once infection has started. Public datasets now include
+          both a bulk time course and single-cell data from infected airway
+          epithelium. I wanted to see whether the two agree, and whether
+          uninfected bystander cells respond differently from infected ones.
+          I started from the data rather than from a preferred gene or drug.
+        </p>
+      </div>
+    </details>
+
+    <details class="thesis-step">
+      <summary>
+        <span class="step-num">02</span>
+        <span><b>Bulk RNA-seq time course</b><small>GSE229685 · persistent responses</small></span>
+      </summary>
+      <div class="step-content">
+        <figure class="research-figure">
+          <img src="assets/02_longitudinal_analysis.png" alt="Workflow diagram for longitudinal bulk RNA-seq analysis of GSE229685" loading="lazy">
+          <figcaption>Bulk workflow: metadata audit, filtering, a donor-adjusted DESeq2 model, timepoint contrasts, and a persistence rule fixed before looking at results.</figcaption>
+        </figure>
+        <ul class="thesis-brief">
+          <li><strong>Design:</strong> 4 donors &times; 6 timepoints (one donor is missing the 24 h sample).</li>
+          <li><strong>Result:</strong> 883 genes changed consistently in at least 3 of the 5 post-infection timepoints compared with 0 h (418 up, 465 down).</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="thesis-step">
+      <summary>
+        <span class="step-num">03</span>
+        <span><b>Single-cell: infected versus bystander cells</b><small>GSE168775 · lineage-level pseudobulk</small></span>
+      </summary>
+      <div class="step-content">
+        <ul class="thesis-brief">
+          <li><strong>Quality control:</strong> library-aware filtering and doublet removal with scDblFinder; 28,144 cells kept.</li>
+          <li><strong>Integration:</strong> compared unintegrated, RPCA and Harmony embeddings with LISI. Integrating by library also mixed conditions, so differential expression used raw counts.</li>
+          <li><strong>Comparison:</strong> pseudobulk infected-versus-bystander tests within the basal, secretory and ciliated lineages.</li>
+        </ul>
+        <figure class="research-figure">
+          <img src="assets/research/lineage-deg-counts.png" alt="Bar chart of FDR-significant infected-versus-bystander genes per lineage: basal about 800, secretory about 120, ciliated about 18" loading="lazy">
+          <figcaption>FDR-significant infected-versus-bystander genes per lineage: basal 807, secretory 122, ciliated 18. Each model has only 2 residual degrees of freedom, so these are hypotheses, not findings.</figcaption>
+        </figure>
+      </div>
+    </details>
+
+    <details class="thesis-step">
+      <summary>
+        <span class="step-num">04</span>
+        <span><b>Cross-dataset convergence</b><small>Where bulk and single-cell agree</small></span>
+      </summary>
+      <div class="step-content">
+        <figure class="research-figure">
+          <img src="assets/research/bulk-sc-convergence.png" alt="Scatter plot of persistent bulk log fold change against single-cell infected-versus-bystander log fold change, with concordant genes in green and discordant genes in purple" loading="lazy">
+          <figcaption>Persistent bulk response (x) against the single-cell infected-versus-bystander response (y). Green genes change in the same direction in both datasets.</figcaption>
+        </figure>
+        <ul class="thesis-brief">
+          <li>110 genes agreed in direction with the bulk response in at least one lineage.</li>
+          <li>15 agreed in at least two lineages, and only <em>OAS1</em> agreed in all three.</li>
+          <li>The genes that survive are interferon-stimulated genes, a known antiviral response rather than a new target.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="thesis-step">
+      <summary>
+        <span class="step-num">05</span>
+        <span><b>Design audit and conclusion</b><small>What the data can and cannot support</small></span>
+      </summary>
+      <div class="step-content">
+        <ul class="thesis-brief">
+          <li><strong>Replication:</strong> the single-cell arm has one pooled-donor library per condition and timepoint. Residual degrees of freedom come from timepoints, not donors, so condition effects have no donor-level replication.</li>
+          <li><strong>Estimability:</strong> I encoded the unbalanced design as pipeline checks on model rank and residual degrees of freedom. Only infected-versus-bystander was estimable in every lineage.</li>
+          <li><strong>Library effects:</strong> the checks traced one cluster to a single library (72.6% of its cells).</li>
+          <li><strong>Infection labels:</strong> only 40.9% of cells labelled &ldquo;infected&rdquo; carried any viral reads.</li>
+        </ul>
+        <p>
+          I reported these limits instead of a candidate target list. I
+          deliberately did not run network or docking analyses, because the
+          candidate set cannot support them. The pipeline and its checks are
+          the reusable part: the same audit can be run on a better-replicated
+          dataset.
+        </p>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- RELEVANT TRAINING -->
+<section class="content-section training-section">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">RELEVANT TRAINING</p>
+      <h2>Genomics <em>&amp; research methods</em></h2>
+    </div>
+  </div>
+
+  <div class="training-grid">
+
+    <article class="training-card">
+      <a class="training-certificate" href="documents/certificates/Coursera_Certificate_1.pdf" target="_blank" rel="noreferrer" aria-label="Open Introduction to Genomic Technologies certificate">
+        <img src="assets/training-certificates/Coursera_Certificate_1-1.jpg" alt="Preview of Introduction to Genomic Technologies certificate" loading="lazy">
+      </a>
+      <div class="training-copy">
+        <h3>Introduction to Genomic Technologies</h3>
+        <p class="muted">Johns Hopkins University · Coursera · Completed</p>
+        <a class="text-link" href="documents/certificates/Coursera_Certificate_1.pdf" target="_blank" rel="noreferrer">View verified certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="training-card">
+      <a class="training-certificate" href="documents/certificates/Coursera_Certificate_2.pdf" target="_blank" rel="noreferrer" aria-label="Open Python for Genomic Data Science certificate">
+        <img src="assets/training-certificates/Coursera_Certificate_2-1.jpg" alt="Preview of Python for Genomic Data Science certificate" loading="lazy">
+      </a>
+      <div class="training-copy">
+        <h3>Python for Genomic Data Science</h3>
+        <p class="muted">Johns Hopkins University · Coursera · Completed</p>
+        <a class="text-link" href="documents/certificates/Coursera_Certificate_2.pdf" target="_blank" rel="noreferrer">View verified certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="training-card">
+      <a class="training-certificate" href="documents/certificates/EDGE_Machine_Learning_with_Python.pdf" target="_blank" rel="noreferrer" aria-label="Open Machine Learning with Python certificate">
+        <img src="assets/training-certificates/EDGE_Machine_Learning_with_Python-1.jpg" alt="Preview of Machine Learning with Python certificate" loading="lazy">
+      </a>
+      <div class="training-copy">
+        <h3>Machine Learning with Python</h3>
+        <p class="muted">KUET Central Computer Center / Bangladesh Computer Council EDGE Project · 80 hours</p>
+        <a class="text-link" href="documents/certificates/EDGE_Machine_Learning_with_Python.pdf" target="_blank" rel="noreferrer">View certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="training-card">
+      <a class="training-certificate" href="documents/certificates/Research_Help_Bangladesh.pdf" target="_blank" rel="noreferrer" aria-label="Open Research Methodology certificate">
+        <img src="assets/training-certificates/Research_Help_Bangladesh-1.jpg" alt="Preview of Research Methodology: Basic to Advanced certificate" loading="lazy">
+      </a>
+      <div class="training-copy">
+        <h3>Research Methodology: Basic to Advanced</h3>
+        <p class="muted">Research Help Bangladesh · 48 hours</p>
+        <a class="text-link" href="documents/certificates/Research_Help_Bangladesh.pdf" target="_blank" rel="noreferrer">View certificate ↗</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <span>© <span class="year"></span> Kazi Nimat Hasan</span>
+  <span>Bioinformatics research and training</span>
+</footer>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
