@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Kazi Nimat Hasan</title>
+<meta name="description" content="Kazi Nimat Hasan, biomedical engineer (KUET 2026) working on computational biology and machine learning for biomedical data. Applying for PhD positions for Fall 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="site-name" href="index.html">Kazi Nimat Hasan</a>
+<nav class="site-nav" aria-label="Main"><a href="index.html">About</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Manuscripts</a><a href="activities.html">Activities</a><a href="documents/academic/Nimat_Hasan_CV.pdf">CV</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Research</h1>
+<p class="muted">What I did on each project, and what it showed.</p>
+
+<section class="entry" id="thesis">
+<h2>Measles host response across bulk and single-cell RNA-seq</h2>
+<p class="meta">Undergraduate thesis, individual &middot; Supervisor: Jeba Fairooz Rahman, Assistant Professor, BME, KUET &middot; Aug 2025 &ndash; Jul 2026 &middot; Grade A+</p>
+<p><strong>Question.</strong> Which host responses to measles virus in human airway epithelium hold up across a bulk RNA-seq time course and a single-cell dataset, and does the public data support that inference?</p>
+<p><strong>What I did.</strong></p>
+<ul>
+<li>Built a configuration-driven, 14-stage R pipeline (DESeq2, Seurat, scDblFinder) that logs parameters and the software environment on every run.</li>
+<li>Bulk data (GSE229685, 4 donors &times; 6 timepoints): 883 genes changed consistently in at least 3 of 5 post-infection timepoints (418 up, 465 down).</li>
+<li>Single-cell data (GSE168775, 28,144 cells after quality control): compared infected with bystander cells by pseudobulk analysis within the basal, secretory and ciliated lineages. I also benchmarked unintegrated, RPCA and Harmony integration with LISI.</li>
+<li>Across datasets, 15 genes agreed in at least two lineages, and only <em>OAS1</em> agreed in all three. Together they point to an interferon response.</li>
+</ul>
+<p><strong>Design audit, the main result.</strong> The single-cell arm has one pooled-donor library per condition and timepoint. The residual degrees of freedom in each lineage model come from timepoints, not donors, so condition effects have no donor-level replication. I encoded these limits as checks in the pipeline. The checks also caught a cluster whose cells were 72.6% from a single library. I reported this limit instead of a candidate target list, and I chose not to run docking on candidates the data cannot support.</p>
+<div class="fig-pair">
+<figure><img src="assets/research/umap-lineages.png" alt="UMAP of airway epithelial cells coloured by broad lineage: basal, ciliated, secretory and unresolved" loading="lazy" width="1200" height="900"><figcaption>Broad epithelial lineage labels on an unintegrated UMAP. Cells without a confident lineage call are labelled Unresolved.</figcaption></figure>
+<figure><img src="assets/research/lineage-deg-counts.png" alt="Bar chart of FDR-significant infected-versus-bystander genes per lineage: basal about 800, secretory about 120, ciliated about 18" loading="lazy" width="1400" height="840"><figcaption>FDR-significant infected-versus-bystander genes per lineage (basal 807, secretory 122, ciliated 18). Each model has only 2 residual degrees of freedom, so these are hypotheses, not findings.</figcaption></figure>
+</div>
+<p class="entry-links"><a href="https://github.com/Nimat007/measles-transcriptomic-analysis">Code on GitHub</a></p>
+</section>
+
+<section class="entry" id="benchmark">
+<h2>Cross-lineage drug-response benchmark</h2>
+<p class="meta">Independent project &middot; Python, scikit-learn</p>
+<ul>
+<li>Benchmarked Ridge regression and Random Forest against a mean baseline for 1,198 compounds, using DepMap gene expression and PRISM AUC.</li>
+<li>Held out whole cancer lineages (5-fold GroupKFold), with feature selection inside each training fold to prevent leakage.</li>
+<li>Neither model beat the baseline error for about two-thirds of compounds. I documented this as a limit of cross-lineage generalisation rather than tuning until a number looked good.</li>
+</ul>
+<p class="entry-links"><a href="https://github.com/Nimat007/cancer-drug-response-benchmark">Code on GitHub</a></p>
+</section>
+
+<section class="entry" id="glucose">
+<h2>Explainable ML glucose estimation with a smartphone-linked LED photometer</h2>
+<p class="meta">Team project, Telemedicine and Health Care Laboratory, KUET &middot; 2026 &middot; I led the experimental work</p>
+<ul>
+<li>Built and debugged a six-channel LED&ndash;phototransistor photometer.</li>
+<li>Revised the assay protocol and redesigned the sample holder to cut reagent use and stabilise readings.</li>
+<li>Collected the 120-measurement dataset of aqueous glucose standards (50&ndash;250 mg/dL) used to train the team&rsquo;s SHAP-explained Random Forest.</li>
+<li>Paper submitted to IEEE ECCE 2027 (second author).</li>
+</ul>
+<p class="entry-links"><a href="https://github.com/Nimat007/AI-driven-glucose-monitoring-system">Code on GitHub</a></p>
+</section>
+
+<section class="entry" id="imaging">
+<h2>CT tumour segmentation (collaborative)</h2>
+<p class="meta">Co-author on two manuscripts led by M. A. Sayed and M. A. Kadir</p>
+<ul>
+<li>Lung cancer: annotated about 1,000 CT images for the dataset, contributed to formal analysis, and reviewed the manuscript.</li>
+<li>Liver tumour: annotated about 1,000 CT images and helped prepare the manuscript.</li>
+</ul>
+<p class="entry-links"><a href="publications.html">Manuscript status</a></p>
+</section>
+
+<section class="entry" id="hydrogel">
+<h2>Chitosan/PVA/gelatin hydrogels for wound dressings</h2>
+<p class="meta">Wet-lab project, KUET &middot; manuscript in preparation (third author)</p>
+<p>Prepared and formulated physically crosslinked composite hydrogels by freeze&ndash;thaw crosslinking and freeze-drying, and ran swelling, gel-fraction and degradation assays.</p>
+</section>
+
+<section class="entry" id="engineering">
+<h2>Engineering projects</h2>
+<ul>
+<li><strong>Pacemaker electrode design (COMSOL Multiphysics), 2024.</strong> Team lab project comparing electrode materials and diameters. <a href="documents/reports/Pacemaker_Electrode_Report.pdf">Report</a> &middot; <a href="https://github.com/Nimat007/Design-and-Analysis-of-A-Pacemaker-Electrode-using-COMSOL-Multiphysics-">Code</a></li>
+<li><strong>Low-cost assistive and IoT devices, 2023&ndash;2025.</strong> Arduino and NodeMCU prototypes: a gesture-based communication aid with a self-made flex sensor, and a smart cradle that monitors crying and room conditions. <a href="https://github.com/Nimat007/Assistive-System-for-Paralyzed-Patients-Using-Motion-Wireless-Communication">Assistive system</a> &middot; <a href="https://github.com/Nimat007/IoT-Based-Baby-Monitoring-System-Smart-Cradle">Smart cradle</a></li>
+</ul>
+</section>
+</div></main>
+<footer class="site-footer"><div class="wrap">Kazi Nimat Hasan &middot; <a href="mailto:kazinimat3@gmail.com">kazinimat3@gmail.com</a> &middot; Last updated December 2026</div></footer>
+</body>
+</html>
