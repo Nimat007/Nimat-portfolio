@@ -1,18 +1,19 @@
-# Kazi Nimat Hasan: academic website
+# Kazi Nimat Hasan — Research Portfolio
 
-Static site served by GitHub Pages at https://nimat007.github.io/Nimat-portfolio/
+Responsive, static multi-page portfolio. It uses a persistent profile card, separate pages, dark/light theme toggle, compact project cards, filters, and expandable detail sections.
 
 ## Pages
-- `index.html`: about, research interests, news, selected work
-- `research.html`: thesis, drug-response benchmark, glucose photometry, CT imaging, hydrogels, engineering projects
-- `publications.html`: manuscripts and their current status
-- `activities.html`: leadership, training, honours
-- `documents/academic/Nimat_Hasan_CV.pdf`: the CV linked from every page
-
-The old page names (`bioinformatics.html`, `projects.html`, `resume.html`, `eca.html`, `contact.html`) redirect to the new pages so existing links keep working.
-
-## Editing
-Each page is plain HTML sharing `styles.css`. The header and footer are repeated in each page, so a change to the navigation must be made in all four.
+- `index.html` — profile introduction and selected research
+- `resume.html` — education, research experience, skills, training, and selected projects
+- `publications.html` — manuscripts with status filters and contribution details
+- `projects.html` — bioinformatics, biomedical devices, and modeling projects
+- `bioinformatics.html` — measles thesis and computational research details
+- `eca.html` — ALOHA awards, leadership, community service, DREAM blood donation certificate, and research-methodology training
+- `contact.html` — email, LinkedIn, GitHub
 
 ## Preview locally
-Run `python -m http.server 8000` in this folder and open http://localhost:8000
+Run `python -m http.server 8000` from this folder, then open `http://localhost:8000`. Or open `index.html` directly.
+
+## Notes
+- The CV at `documents/academic/Nimat_Hasan_CV.pdf` is the plain academic CV; keep it in step with the site.
+- Thesis result figures are in `assets/research/` and come from the v2 pipeline outputs.
