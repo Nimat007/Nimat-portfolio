@@ -1,7 +1,7 @@
 /* Kazi Nimat Hasan: personal academic site. Editorial palette. */
 :root{
   --paper:#f4f2ec; --paper-2:#ebe8df; --ink:#1a1e23; --ink-2:#4a4f56; --rule-soft:#d6d2c6;
-  --chestnut:#5c2d12; --amber:#efc96a; --rose:#d4669f; --rose-deep:#9e2f6b; --rose-light:#f2c6dd;
+  --chestnut:#23463a; --amber:#efc96a; --rose:#e0b23f; --rose-deep:#2b5d47; --rose-light:#dfe9e1;
   --fern:#2c8549; --fern-light:#d7ead9; --butter:#f2d35e;
   --serif:"Newsreader", Georgia, "Times New Roman", serif;
   --mono:"Xanh Mono", "Courier Prime", "Courier New", monospace;
@@ -79,6 +79,11 @@ p{margin:0 0 1em}
 .entry h3{font-size:32px;margin:6px 0 10px}
 .entry .meta{display:flex;flex-wrap:wrap;gap:6px 18px}
 .entry .q{font-style:italic;font-size:22px;line-height:1.4;margin:0 0 14px;padding-left:16px;border-left:3px solid var(--rose)}
+.entry-figure figcaption{font-family:var(--mono);text-transform:uppercase;font-size:12px;letter-spacing:.06em;color:var(--ink-2);padding:6px 10px;border-top:1px solid var(--ink);background:var(--paper)}
+.entry-figure.illus img{object-fit:contain;background:var(--paper)}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;margin-top:20px}
+.about p{font-size:20px;line-height:1.55}
+.about dl.kv dt{padding-top:16px}
 .entry p{max-width:64ch}
 .entry-figure{border:1px solid var(--ink);background:#fff;align-self:start}
 .entry-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
@@ -108,13 +113,13 @@ details p{font-size:17px;margin:.5em 0}
 
 /* coloured panels */
 .panel{padding:56px 48px;margin:64px 0 0;border:1px solid var(--ink)}
-.panel.rose{background:var(--rose);color:#fff}
+.panel.rose{background:var(--rose);color:var(--ink)}
 .panel.chestnut{background:var(--chestnut);color:var(--amber)}
 .panel h2{font-family:var(--mono);text-transform:uppercase;font-weight:400;font-size:clamp(30px,3.6vw,50px);line-height:1.05;margin-bottom:16px}
 .panel p{font-size:20px;max-width:52ch}
 .panel a:not(.btn){color:inherit;text-decoration:underline}
-.panel .btn{border-color:#fff;color:#fff}
-.panel .btn.white{background:#fff;color:var(--ink)}
+.panel .btn{border-color:var(--ink);color:var(--ink)}
+.panel .btn.white{background:var(--ink);color:var(--paper)}
 .panel.chestnut .btn{border-color:var(--amber);color:var(--amber)}
 .panel.chestnut .btn.white{background:var(--amber);color:var(--ink)}
 
@@ -188,6 +193,7 @@ dl.kv dt{font-family:var(--mono);text-transform:uppercase;font-size:14px;letter-
   dl.kv{grid-template-columns:1fr}
   dl.kv dd{padding-top:0}
   .feature{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr;gap:10px}
   .facts{grid-template-columns:1fr}
   .panel{padding:36px 22px}
   .site-nav{gap:4px 14px}
