@@ -198,3 +198,9 @@ dl.kv dt{font-family:var(--mono);text-transform:uppercase;font-size:14px;letter-
   .panel{padding:36px 22px}
   .site-nav{gap:4px 14px}
 }
+
+/* justified body text */
+p,.about p,.entry p,.org p,.card p,.row p,.step p,.step li,.row li,details p,details li,.pub-authors,.panel p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.spread-center p,.intro .lede,.entry .q,dl.kv dd{text-align:left;hyphens:manual}
+.spread-center p{text-align:center}
+.about dl.kv{grid-template-columns:130px minmax(0,1fr)}
