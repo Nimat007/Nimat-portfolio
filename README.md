@@ -1,13 +1,14 @@
 # Kazi Nimat Hasan — Research Portfolio
 
-Responsive, static multi-page portfolio. It uses a persistent profile card, separate pages, dark/light theme toggle, compact project cards, filters, and expandable detail sections.
+Static multi-page academic site: a simple top navigation, a warm off-white layout with serif headings, and plain-language research entries.
 
 ## Pages
-- `index.html` — profile introduction and selected research
+- `index.html` — introduction, recent news, current research, thesis, selected projects
+- `research.html` — research experience and ongoing projects, in plain language
 - `resume.html` — education, research experience, skills, training, and selected projects
 - `publications.html` — manuscripts with status filters and contribution details
 - `projects.html` — bioinformatics, biomedical devices, and modeling projects
-- `bioinformatics.html` — measles thesis and computational research details
+- `bioinformatics.html` — measles thesis summary
 - `eca.html` — ALOHA awards, leadership, community service, DREAM blood donation certificate, and research-methodology training
 - `contact.html` — email, LinkedIn, GitHub
 
