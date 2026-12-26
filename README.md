@@ -1,6 +1,6 @@
 # Kazi Nimat Hasan — Research Portfolio
 
-Static multi-page academic site: a simple top navigation, a warm off-white layout with serif headings, and plain-language research entries.
+Static multi-page academic site: a simple top navigation, an editorial palette (paper, chestnut, amber, rose; Newsreader + Xanh Mono), a short contents-style homepage, and one topic per page.
 
 ## Pages
 - `index.html` — introduction, recent news, current research, thesis, selected projects

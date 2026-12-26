@@ -7,49 +7,41 @@
 <title>Measles thesis | Kazi Nimat Hasan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-<a class="brand" href="index.html">Kazi Nimat Hasan</a>
-<nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html" class="active">Research</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a href="resume.html">CV</a><a href="eca.html">Leadership</a><a href="contact.html">Contact</a></nav>
+<a class="brand" href="index.html">Kazi Nimat <em>Hasan</em></a>
+<nav class="site-nav" aria-label="Main navigation"><a href="research.html">Research</a><a href="bioinformatics.html" class="active">Thesis</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a href="eca.html">Leadership</a><a href="resume.html">CV</a><a href="contact.html">Contact</a></nav>
 </div></header>
-<main class="wrap">
+<main class="wrap" id="main">
 
-<section class="page-intro"><p class="meta">Undergraduate thesis · Computational biology</p><h1>Measles host response across bulk and single-cell RNA-seq</h1>
+<section class="intro"><span class="label">02 · Undergraduate thesis</span><h1>Measles host response</h1>
 <p class="lede">The 2026 measles outbreak in Bangladesh made me ask what the body’s response to measles looks like once infection has started. I built a reproducible R pipeline that combines two public datasets from infected human airway tissue. The most useful result turned out to be an audit of the study design: it showed which comparisons the data can support, and which they cannot.</p>
-<div class="link-row"><a class="btn solid" href="https://github.com/Nimat007/measles-transcriptomic-analysis" target="_blank" rel="noreferrer">Code on GitHub</a><a class="btn" href="mailto:kazinimat3@gmail.com?subject=Thesis%20materials">Request thesis materials</a></div></section>
-
-<section class="block" id="measles">
-<article class="entry"><div class="entry-figure" style="aspect-ratio:auto"><img src="assets/research/umap-lineages.png" alt="UMAP of measles-infected airway epithelial cells coloured by lineage" style="object-fit:contain"></div><div>
+<div class="btn-row"><a class="btn primary" href="https://github.com/Nimat007/measles-transcriptomic-analysis" target="_blank" rel="noreferrer">Code on GitHub</a><a class="btn" href="mailto:kazinimat3@gmail.com?subject=Thesis%20materials">Request thesis materials</a></div></section>
+<section class="sec" id="measles">
+<article class="entry"><div class="num">↳</div><div>
+<div class="meta"><span class="label">Individual thesis · Supervisor: Dr. G. M. Mahmudur Rahman, KUET · Aug 2025 – Jul 2026</span></div>
 <h3>Integrated Transcriptomic Analysis for Host-Directed Target Discovery in Measles Virus Infection</h3>
-<p class="meta">Individual thesis · Supervisor: Dr. G. M. Mahmudur Rahman, Department of Biomedical Engineering, KUET · Aug 2025 – Jul 2026</p>
 <p class="q">Which host responses to measles hold up across a bulk time course and single-cell data, and does the public data support that inference?</p>
 <div class="facts"><span><strong>Bulk data:</strong> GSE229685, 4 donors × 6 timepoints</span><span><strong>Single-cell data:</strong> GSE168775, 8 libraries, 28,144 cells</span><span><strong>Tools:</strong> R, DESeq2, Seurat, scDblFinder, Harmony, RPCA, LISI</span><span><strong>Pipeline:</strong> 14 configuration-driven stages, logged on every run</span></div>
-</div></article>
-
-<div class="steps">
+</div><div class="entry-figure"><img src="assets/research/umap-lineages.png" alt="UMAP of measles-infected airway epithelial cells coloured by lineage" style="object-fit:contain"></div></article>
 <details class="step" open><summary>Motivation<small>Why measles, and why the host response</small></summary>
 <figure class="figure"><img src="assets/01_measles_outbreak.png" alt="Illustration and reported-case chart concerning measles in Bangladesh" loading="lazy"><figcaption>Public-health context: the 2026 measles outbreak in Bangladesh.</figcaption></figure>
 <p>Vaccination prevents measles, but it does not explain what happens in the airway once infection has started. Public datasets now include both a bulk time course and single-cell data from infected airway epithelium. I wanted to see whether the two agree, and whether uninfected neighbouring (“bystander”) cells respond differently from infected ones.</p></details>
-
 <details class="step"><summary>Bulk RNA-seq time course<small>GSE229685 · responses that persist over time</small></summary>
 <figure class="figure"><img src="assets/02_longitudinal_analysis.png" alt="Workflow diagram for longitudinal bulk RNA-seq analysis" loading="lazy"><figcaption>Bulk workflow: metadata audit, filtering, a donor-adjusted DESeq2 model, timepoint contrasts, and a persistence rule fixed before looking at results.</figcaption></figure>
 <ul><li><strong>Design:</strong> 4 donors × 6 timepoints (one donor is missing the 24 h sample).</li><li><strong>Result:</strong> 883 genes changed consistently in at least 3 of the 5 post-infection timepoints compared with 0 h (418 up, 465 down).</li></ul></details>
-
 <details class="step"><summary>Single-cell: infected versus bystander cells<small>GSE168775 · comparisons within each cell type</small></summary>
 <ul><li><strong>Quality control:</strong> library-aware filtering and doublet removal with scDblFinder; 28,144 cells kept.</li><li><strong>Integration:</strong> compared unintegrated, RPCA and Harmony embeddings with LISI. Integrating by library also mixed conditions, so differential expression used raw counts.</li><li><strong>Comparison:</strong> pseudobulk infected-versus-bystander tests within basal, secretory and ciliated cells.</li></ul>
 <figure class="figure"><img src="assets/research/lineage-deg-counts.png" alt="Bar chart of significant genes per lineage" loading="lazy"><figcaption>Significant infected-versus-bystander genes per lineage: basal 807, secretory 122, ciliated 18. Each model has only 2 residual degrees of freedom, so these are hypotheses, not findings.</figcaption></figure></details>
-
 <details class="step"><summary>Where the two datasets agree<small>Cross-dataset convergence</small></summary>
 <figure class="figure"><img src="assets/research/bulk-sc-convergence.png" alt="Scatter plot of bulk versus single-cell fold changes" loading="lazy"><figcaption>Persistent bulk response (x) against the single-cell infected-versus-bystander response (y). Green genes change in the same direction in both datasets.</figcaption></figure>
 <ul><li>110 genes agreed in direction with the bulk response in at least one cell type.</li><li>15 agreed in at least two, and only <em>OAS1</em> agreed in all three.</li><li>The genes that survive are interferon-stimulated genes: a known antiviral response rather than a new target.</li></ul></details>
-
 <details class="step"><summary>Design audit and conclusion<small>What the data can and cannot support</small></summary>
 <ul><li><strong>Replication:</strong> the single-cell arm has one pooled-donor library per condition and timepoint. Residual degrees of freedom come from timepoints, not donors, so condition effects have no donor-level replication.</li><li><strong>Estimability:</strong> I encoded the unbalanced design as pipeline checks on model rank and residual degrees of freedom. Only infected-versus-bystander was estimable in every cell type.</li><li><strong>Library effects:</strong> the checks traced one cluster to a single library (72.6% of its cells).</li><li><strong>Infection labels:</strong> only 40.9% of cells labelled “infected” carried any viral reads.</li></ul>
 <p>I reported these limits instead of a list of candidate targets. The pipeline and its checks are the reusable part: the same audit can be run on a better-replicated dataset.</p></details>
-</div>
 </section>
 
 </main>
